@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-cream text-deep font-sans; }
+h1,h2,h3 { @apply font-serif; }
+
+.btn { @apply inline-flex items-center justify-center rounded-md px-5 py-2.5 text-sm font-medium transition; }
+.btn-primary { @apply bg-accent text-white hover:bg-deep; }
+.btn-ghost { @apply border border-sand text-deep hover:bg-sand/50; }
+.input { @apply w-full rounded-md border border-sand bg-white px-3 py-2 text-sm focus:border-accent focus:outline-none; }
+.card { @apply rounded-lg border border-sand bg-white p-6 shadow-sm; }
+.badge { @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs; }
